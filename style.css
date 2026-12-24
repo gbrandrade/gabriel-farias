@@ -1,0 +1,53 @@
+@font-face {
+    font-family: 'ABCDiatypeTrial-Regular';
+    src: url('fonts/ABCDiatypeTrial-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'ABCDiatypeTrial-Regular', sans-serif;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+h2 {
+    font-size: 96px;
+    font-weight: 400;
+    width: fit-content;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+body:has(h2:hover) h2 {
+    opacity: 0.5;
+}
+
+body:has(h2:hover) h2:hover {
+    opacity: 1;
+}
+
+p {
+    position: fixed;
+    right: 40px;
+    bottom: 40px;
+    font-size: 32px;
+    line-height: 1.6;
+    text-align: right;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+h2:hover + p {
+    opacity: 1;
+}
